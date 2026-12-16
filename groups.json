@@ -598,6 +598,21 @@
   {
     "type": "Feature",
     "properties": {
+      "name": "University of Surrey",
+      "email": "rss@surrey.ac.uk",
+      "postcode": "GU2 7TE"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.584862,
+        51.242521
+      ]
+    }
+  },
+  {
+    "type": "Feature",
+    "properties": {
       "name": "Swansea Academy of Advanced Computing, Swansea University",
       "head": "Ed Bennett/Mark Dawson",
       "website": "No external website but https://twitter.com/sa2c_swansea",
