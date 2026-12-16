@@ -317,6 +317,13 @@ postcode = "G4 0NG"
 lat = 55.861521
 lon = -4.239865
 
+[surrey]
+name = "University of Surrey"
+email = "rss@surrey.ac.uk"
+postcode = "GU2 7TE"
+lat = 51.242521 
+lon = -0.584862
+
 [swansea]
 name = "Swansea Academy of Advanced Computing, Swansea University"
 head = "Ed Bennett/Mark Dawson"
